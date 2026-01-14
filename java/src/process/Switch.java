@@ -1,15 +1,13 @@
-package edu.caleb.rojas.actividad1.process;
+package process;
 
 public class Switch {
-    private boolean is0n;
 
-    public void prenderSwitch(){
-        this.is0n = true;
+    private boolean isOn;
+    public void prenderSwitch() {isOn=true; }
+    public void apagarSwitch() {
+        isOn=false;
     }
-    public void apagarSwitch(){
-        this.is0n = false;
+    public boolean isOn() {
+        return this.isOn;
     }
-
-    public boolean is0n(){
-    return this.is0n;
 }
